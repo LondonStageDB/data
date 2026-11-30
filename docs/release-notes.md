@@ -10,7 +10,7 @@ entries in the Cast table.
 ### Enhancements
 * Adjusts spacing, spelling, and capitalization for 10784 PerformerClean
 values and 8420 RoleClean values in the Cast table. 
-* Adds a provisional DisplayDate that will be used for future development purposes.
+* Adds a provisional DisplayDate table that will be used for future development purposes.
 
 ### Contributors
 * Mattie Burkert
