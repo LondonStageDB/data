@@ -2,14 +2,15 @@
 
 ## 2.2
 
-Released November 25, 2026.
+Released November 30, 2026.
 
-A minor release that adds corrects and standardizes thousands of cast
+A minor release that corrects typos and standardizes thousands of
 entries in the Cast table.
 
 ### Enhancements
 * Adjusts spacing, spelling, and capitalization for 10784 PerformerClean
 values and 8420 RoleClean values in the Cast table. 
+* Adds a provisional DisplayDate that will be used for future development purposes.
 
 ### Contributors
 * Mattie Burkert
